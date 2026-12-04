@@ -8,7 +8,9 @@ to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 > [!NOTE]
 > Published as `@grafctory/flow` from version 0.13.1; earlier versions were published as `@metreeca/flow`.
 
-## [0.14.0](https://github.com/grafctory/flow/compare/v0.13.2...HEAD)
+## [Unreleased](https://github.com/grafctory/flow/compare/v0.14.0...HEAD)
+
+## [0.14.0](https://github.com/grafctory/flow/compare/v0.13.2...v0.14.0) - 2026-12-04
 
 ### Changed
 
