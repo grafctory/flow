@@ -53,15 +53,15 @@
     "clean": "ush rm dist docs node_modules",
     "prime": "npm ci",
     "setup": "npm ci && ush ln",
-    "build": "ush rm dist docs && npx tsc && npx typedoc",
+    "build": "ush rm dist docs && tsc -p tsconfig.build.json && npx typedoc",
     "check": "npx vitest --typecheck run",
     "proof": "ush up npx typedoc --watch + ush ws --open docs"
   },
   "dependencies": {
-    "@grafctory/core": "^0.14.0"
+    "@grafctory/core": "^0.15.0"
   },
   "devDependencies": {
-    "@grafctory/rack": "^0.8.0",
+    "@grafctory/rack": "^0.8.3",
     "typedoc": "^0.28.14",
     "typescript": "^6.0.3",
     "vitest": "^4.0.13"
