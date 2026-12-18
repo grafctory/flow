@@ -104,7 +104,7 @@ describe("trim()", () => {
 
 		it("should draw the task from the whole feed", async () => {
 
-			const values = await items([undefined, 1, 2])(trim(take(2)))(toArray());
+			const values = await items([undefined, 1, 2])(trim(take<undefined | number>(2)))(toArray());
 
 			expect(values).toEqual([1]); // the quota is spent on the items drawn, undefined ones included
 

@@ -1,11 +1,12 @@
 {
   "tsconfig": "./tsconfig.build.json",
+  "hostedBaseUrl": "https://grafctory.github.io/flow/",
   "includeVersion": true,
   "excludeExternals": true,
+  "sortEntryPoints": false,
   "sort": [
     "source-order"
   ],
-  "sortEntryPoints": false,
   "categorizeByGroup": true,
   "groupOrder": [
     "Variables",
@@ -14,23 +15,33 @@
     "*"
   ],
   "useFirstParagraphOfCommentAsSummary": true,
+  "externalSymbolLinkMappings": {
+    "global": {
+      "Error": "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Error",
+      "TypeError": "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/TypeError"
+    },
+    "typescript": {
+      "AbortSignal": "https://developer.mozilla.org/en-US/docs/Web/API/AbortSignal",
+      "Promise": "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Promise",
+      "PropertyKey": "https://www.typescriptlang.org/docs/handbook/2/keyof-types.html",
+      "ReadonlyMap": "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Map",
+      "ReadonlySet": "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Set"
+    },
+    "@grafctory/core": {
+      "ascending": "https://grafctory.github.io/core/functions/order.ascending.html",
+      "Awaitable": "https://grafctory.github.io/core/types/async.Awaitable.html",
+      "Awaitables": "https://grafctory.github.io/core/types/async.Awaitables.html",
+      "Comparator": "https://grafctory.github.io/core/types/order.Comparator.html",
+      "immutable": "https://grafctory.github.io/core/functions/values.immutable.html",
+      "Optional": "https://grafctory.github.io/core/types/index.Optional.html",
+      "Primitive": "https://grafctory.github.io/core/types/index.Primitive.html"
+    }
+  },
   "favicon": "https://www.metreeca.com/200.svg",
   "sourceLinkExternal": true,
   "markdownLinkExternal": true,
   "navigationLinks": {
     "GitHub": "https://github.com/grafctory/flow"
-  },
-  "externalSymbolLinkMappings": {
-    "@grafctory/core": {
-      "ascending": "https://grafctory.github.io/core/functions/order.ascending.html",
-      "Comparator": "https://grafctory.github.io/core/types/order.Comparator.html",
-      "immutable": "https://grafctory.github.io/core/functions/values.immutable.html",
-      "Primitive": "https://grafctory.github.io/core/types/index.Primitive.html"
-    },
-    "global": {
-      "Error": "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Error",
-      "TypeError": "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/TypeError"
-    }
   },
   "githubPages": false,
   "hideGenerator": true,
